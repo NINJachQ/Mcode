@@ -1,3 +1,7 @@
+<img width="1080" height="1920" alt="2-Mcode-v1 2-promo-en-14s" src="https://github.com/user-attachments/assets/acae909a-0d06-49b1-88ad-b8a6fd9e6a7e" />
+<img width="1080" height="1920" alt="1-Mcode-v1 2-promo-en-08s" src="https://github.com/user-attachments/assets/feef06e2-5134-493a-93fb-8c97dbe5bbdd" />
+<img width="1080" height="1920" alt="0-Mcode-v1 2-promo-en-02s" src="https://github.com/user-attachments/assets/9bbb4e33-0760-4d6f-9f4c-eba121bc230b" />
+<img width="1254" height="1254" alt="Nowoczesna ikona kodowania w odcieniach teal (1)" src="https://github.com/user-attachments/assets/66458a26-db90-44f3-bb1b-452b6bf5ab7d" />
 # 💻 Mcode
 
 > **AI-powered Minecraft plugin development, made simple.**
