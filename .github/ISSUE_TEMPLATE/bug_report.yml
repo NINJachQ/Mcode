@@ -1,0 +1,28 @@
+name: Bug report
+description: Something in Mcode doesn't work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Mcode version
+      placeholder: Beta v1.4.0
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: target
+    attributes:
+      label: Platform and Minecraft version
+      placeholder: Paper 26.4.1
+  - type: textarea
+    id: log
+    attributes:
+      label: Log or screenshot
+      description: Remove API keys and passwords before posting.

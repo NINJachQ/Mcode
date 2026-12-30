@@ -1,69 +1,96 @@
-<img width="1080" height="1920" alt="2-Mcode-v1 2-promo-en-14s" src="https://github.com/user-attachments/assets/acae909a-0d06-49b1-88ad-b8a6fd9e6a7e" />
-<img width="1080" height="1920" alt="1-Mcode-v1 2-promo-en-08s" src="https://github.com/user-attachments/assets/feef06e2-5134-493a-93fb-8c97dbe5bbdd" />
-<img width="1080" height="1920" alt="0-Mcode-v1 2-promo-en-02s" src="https://github.com/user-attachments/assets/9bbb4e33-0760-4d6f-9f4c-eba121bc230b" />
-<img width="1254" height="1254" alt="Nowoczesna ikona kodowania w odcieniach teal (1)" src="https://github.com/user-attachments/assets/66458a26-db90-44f3-bb1b-452b6bf5ab7d" />
-# 💻 Mcode
+<p align="center">
+  <img src="assets/banner.png" alt="Mcode – AI-powered Minecraft plugin development, by Mcore Studio" width="100%">
+</p>
 
-> **AI-powered Minecraft plugin development, made simple.**
+<p align="center">
+  <img src="assets/badge-version.svg" alt="version 1.4.0 beta">
+  <img src="assets/badge-platform.svg" alt="Windows 10/11">
+  <img src="assets/badge-minecraft.svg" alt="Minecraft 1.20 – 26.4.1">
+  <img src="assets/badge-studio.svg" alt="made by Mcore Studio">
+</p>
 
-Mcode is a modern desktop application designed for Minecraft developers. Create, edit, debug, and manage Minecraft plugins with the help of AI.
+<p align="center">
+  <a href="https://github.com/NINJachQ/Mcode/releases/latest"><img src="assets/download.svg" alt="Download Mcode for Windows"></a>
+</p>
 
-Built with developers in mind, Mcode combines powerful AI tools, project management, and a clean interface to make plugin development **faster, easier, and more accessible**.
+<p align="center">
+  Describe the plugin you want. Mcode writes the code, shows you every change and builds it with Gradle.
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/workspace.png" alt="Mcode workspace: file tree, code editor and AI chat" width="100%">
+</p>
 
 ## ✨ Features
 
-* 🤖 **AI-powered plugin development**
-* 🧩 Create and edit Minecraft plugins
-* 🐛 AI-assisted debugging and error analysis
-* 📁 Project management
-* ⚡ Fast and simple workflow
-* 🟢 Support for **Paper** and other popular server platforms
-* 👤 User accounts and authentication
-* 🔄 Continuous updates and improvements
+| | |
+|---|---|
+| 🤖 **AI agent** | Ask, Build, Edit, Fix, Explain, Texture and Plan modes |
+| 🔍 **You stay in control** | Review each file change, apply or reject it, and roll back a whole session |
+| 🛠️ **Fix error** | A failed build goes back to the agent with one click |
+| 🔑 **Your own keys** | Gemini, Claude, ChatGPT, or any OpenAI-compatible API |
+| 🧱 **Platforms** | Paper, Spigot, Bukkit and Velocity, in Java or Kotlin |
+| 🎮 **Versions** | Minecraft 1.20 – 26.4.1 |
+| 🖼️ **Textures** | Pixel-art textures and resource pack checks |
+| 🎨 **Your look** | 4 colour palettes, dark and light mode, English and Polish |
 
-## 📥 Download
+## 📸 Screenshots
 
-### 🪟 Windows
+<p align="center">
+  <img src="assets/screenshots/home.png" alt="Home screen with recent projects" width="100%"><br>
+  <sub>Your projects</sub>
+</p>
 
-**Mcode Beta v1.0**
+<table>
+  <tr>
+    <td width="50%"><img src="assets/screenshots/appearance.png" alt="Appearance settings"></td>
+    <td width="50%"><img src="assets/screenshots/providers.png" alt="Adding a custom AI provider"></td>
+  </tr>
+  <tr>
+    <td align="center">Palettes, modes and language</td>
+    <td align="center">Add your own AI provider</td>
+  </tr>
+</table>
 
-[⬇️ Download Mcode Beta v1.0](https://github.com/NINJachQ/Mcode/releases/tag/Mcode)
+## 🚀 Getting started
 
-**Mcode Beta v1.1**
+1. Download the installer from the [latest release](https://github.com/NINJachQ/Mcode/releases/latest) and run it.
+2. Sign in or create an account.
+3. Open **Settings → AI providers** and paste your API key.
+4. Click **New project**, pick a platform and Minecraft version, and describe your plugin.
 
-[⬇️ Download Mcode Beta v1.1](https://github.com/NINJachQ/Mcode/releases/tag/McodeBetav1.1)
+Building plugins needs Java (the version depends on the Minecraft version you target).
 
-**Mcode Beta v1.2**
+> [!WARNING]
+> Mcode is in **beta**. Review AI-generated code and test your plugin on a test server before using it in production. Support for the newest Minecraft versions depends on the builds Paper has published.
 
-[⬇️ Download Mcode Beta v1.2](https://github.com/NINJachQ/Mcode/releases/tag/McodeBetav1.2)
+<details>
+<summary><b>Older versions</b></summary>
 
-> ⚠️ Mcode is currently in **Beta**. You may encounter bugs or unfinished features.
+- [Mcode Beta v1.2](https://github.com/NINJachQ/Mcode/releases/tag/McodeBetav1.2)
+- [Mcode Beta v1.1](https://github.com/NINJachQ/Mcode/releases/tag/McodeBetav1.1)
+- [Mcode v1.0](https://github.com/NINJachQ/Mcode/releases/tag/Mcode)
 
-More platforms will be available in the future.
+</details>
+
+See the [changelog](CHANGELOG.md) for what's new.
 
 ## ❤️ Support Mcore
 
-If you enjoy Mcode and want to support its development, you can donate here:
+<p align="center">
+  <a href="https://tipply.pl/@ninjachqyt"><img src="assets/tipply.svg" alt="Tipply"></a>
+  <a href="https://buymeacoffee.com/dCa8LPJjNI"><img src="assets/buymeacoffee.svg" alt="Buy Me a Coffee"></a>
+  <a href="https://buycoffee.to/ninjachq"><img src="assets/buycoffee.svg" alt="BuyCoffee"></a>
+</p>
 
-* ☕ **Tipply:** https://tipply.pl/@ninjachqyt
-* ☕ **Buy Me a Coffee:** https://buymeacoffee.com/dCa8LPJjNI
-* ☕ **BuyCoffee:** https://buycoffee.to/ninjachq
+## 🧑‍💻 Development
 
-Every bit of support helps us continue developing Mcode! 🚀
+Issues and pull requests are welcome. [Report a bug or suggest a feature](https://github.com/NINJachQ/Mcode/issues/new/choose).
 
-## 🛠️ Development
-
-Mcode is actively being developed. New features, improvements, and bug fixes are continuously being worked on.
-
-If you find a bug or have an idea for a feature, feel free to open an **Issue** or **Pull Request**.
-
-## 📜 License
+## 📄 License
 
 More information about the license will be added soon.
 
 ---
 
-**Mcode** • Build smarter. Code faster. 🚀
-
-By Mcore Studio
-
+<p align="center"><b>Mcode • Build smarter. Code faster. 🚀</b><br>By Mcore Studio</p>
